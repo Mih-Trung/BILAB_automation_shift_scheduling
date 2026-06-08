@@ -1,0 +1,39 @@
+input:
+  sheet: "Khảo sát"
+  employee_id_column: "A"
+  first_shift_column: "B"
+  first_data_row: 4
+  last_data_row: 32
+  days: ["T2", "T3", "T4", "T5", "T6", "T7", "CN"]
+  shifts_per_day: 5
+
+limited_group:
+  sheet: "Limited"
+  range: "A4:A19"
+  preferred_max_weekly_shifts: 2
+
+schedule:
+  days: ["T2", "T3", "T4", "T5", "T6", "T7"]
+  shifts: [1, 2, 3, 4]
+  preferred_min_people_per_shift: 2
+  max_people_per_shift: 3
+
+solver:
+  trial_count: 10
+  max_time_seconds_per_trial: 5
+  random_seed: 42
+
+weights:
+  uncovered_shift_penalty: 10000
+  understaffed_shift_penalty: 500
+  unused_employee_penalty: 120
+  fairness_range_penalty: 80
+  limited_over_quota_penalty: 50
+  over_five_base_penalty: 40
+  over_five_multiplier: 2
+  contiguous_shift_reward: 15
+  same_day_multi_shift_reward: 8
+
+output:
+  filename: "Shift_scheduled.xlsx"
+  overwrite: true

@@ -1,0 +1,19 @@
+[project]
+name = "bilab-shift-scheduling"
+version = "0.1.0"
+description = "Automation shift scheduling for BILAB center"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "ortools>=9.10",
+  "openpyxl>=3.1",
+  "PyYAML>=6.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -157,6 +157,10 @@ ENV/
 env.bak/
 venv.bak/
 
+# Generated scheduler outputs
+Shift_scheduled.xlsx
+test_files/outputs/*.xlsx
+
 # Spyder project settings
 .spyderproject
 .spyproject
